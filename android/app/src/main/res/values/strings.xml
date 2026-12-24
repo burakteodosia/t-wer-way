@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TWer Way</string>
+
+    <string name="title_brand">TOWER WAY</string>
+    <string name="splash_tagline">BUILD INTO THE SKYLINE</string>
+    <string name="splash_loading">PREPARING THE SITE</string>
+
+    <string name="cd_logo">TOWER WAY EMBLEM</string>
+    <string name="cd_pause">PAUSE THE BUILD</string>
+    <string name="cd_lane">SHAFT LANE %1$d</string>
+    <string name="cd_wind_calm">WIND CALM</string>
+    <string name="cd_wind_left">WIND %1$d LANES LEFT</string>
+    <string name="cd_wind_right">WIND %1$d LANES RIGHT</string>
+
+    <string name="play">PLAY</string>
+    <string name="menu_resume_line">STAGE %1$02d · %2$d FLOORS</string>
+    <string name="route_levels">LEVELS</string>
+    <string name="route_collection">COLLECTION</string>
+    <string name="route_missions">MISSIONS</string>
+    <string name="route_tutorial">TUTORIAL</string>
+    <string name="route_settings">SETTINGS</string>
+    <string name="rivets_label">RIVETS</string>
+    <string name="stat_best">BEST</string>
+    <string name="stat_stages">STAGES</string>
+    <string name="stat_stars">STARS</string>
+    <string name="tile_levels_value">%1$02d / %2$02d</string>
+    <string name="tile_missions_value">%1$d / %2$d READY</string>
+    <string name="disclaimer_home">18+ · VIRTUAL REWARDS ONLY · NO REAL MONEY</string>
+    <string name="disclaimer_settings">18+ · VIRTUAL REWARDS ONLY · NO REAL MONEY · FULLY OFFLINE</string>
+
+    <string name="game_stage">STAGE %1$02d</string>
+    <string name="game_floors">%1$02d / %2$02d</string>
+    <string name="meter_balance">BALANCE</string>
+    <string name="meter_structure">STRUCTURE</string>
+    <string name="state_balance_level">TOWER UPRIGHT</string>
+    <string name="state_balance_left">LEANING LEFT %1$d OF 10</string>
+    <string name="state_balance_right">LEANING RIGHT %1$d OF 10</string>
+    <string name="state_structure">STRUCTURE %1$d PERCENT</string>
+    <string name="wind_label">WIND</string>
+    <string name="action_drop">DROP</string>
+    <string name="action_counter">COUNTER</string>
+    <string name="action_repair">REPAIR</string>
+    <string name="state_no_weak_floor">NO WEAK FLOOR</string>
+    <string name="state_weak_floor">WEAK FLOOR CRACKED</string>
+    <string name="state_repair_armed">REPAIR ARMED</string>
+    <string name="state_counter_charges">%1$d COUNTERWEIGHTS LEFT</string>
+    <string name="hint_lane">PICK A LANE TO MOVE THE PLATFORM</string>
+    <string name="hint_drag">SLIDE ACROSS THE SHAFT TO MOVE THE PLATFORM</string>
+    <string name="hint_repair">USE REPAIR THEN CATCH THE NEXT SECTION</string>
+    <string name="counter_badge">%1$d</string>
+
+    <string name="pause_title">BUILD PAUSED</string>
+    <string name="pause_body">The shaft is held and the crane is idle.</string>
+    <string name="pause_resume">RESUME</string>
+    <string name="pause_rebuild">REBUILD</string>
+    <string name="pause_leave">LEAVE SITE</string>
+
+    <string name="result_cleared">SKYLINE SECURED</string>
+    <string name="result_tilt">THE TOWER WENT OVER</string>
+    <string name="result_structure">THE FRAME GAVE OUT</string>
+    <string name="result_weak">THE CRACKED FLOOR LET GO</string>
+    <string name="result_stars">%1$d OF 3 STARS EARNED</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_floors">FLOORS</string>
+    <string name="stat_streak">BEST STREAK</string>
+    <string name="result_reward">+%1$d RIVETS</string>
+    <string name="result_seed">SEED %1$d</string>
+    <string name="result_empty">THE FOUNDATION NEVER LEFT THE GROUND</string>
+    <string name="cta_next_stage">NEXT STAGE</string>
+    <string name="cta_build_again">BUILD AGAIN</string>
+    <string name="cta_menu">MENU</string>
+
+    <string name="tutorial_title">TUTORIAL</string>
+    <string name="tutorial_step">STEP %1$d OF 4</string>
+    <string name="tutorial_1_title">CATCH THE SECTION</string>
+    <string name="tutorial_1_body">Pick a lane in the shaft and the elevator platform slides under the falling section. A centred catch is clean, one lane off is an edge catch, two lanes off and the section shatters.</string>
+    <string name="tutorial_2_title">READ THE WIND</string>
+    <string name="tutorial_2_body">The gauge shows how hard the wind blows and the marks show where it bites. At every mark the section jumps one lane, so wait in the landing lane and not in the spawn lane.</string>
+    <string name="tutorial_3_title">KEEP THE BALANCE</string>
+    <string name="tutorial_3_body">Edge catches lean the tower, clean catches straighten it. When the balance meter turns amber, spend a counterweight to shove the frame back toward centre.</string>
+    <string name="tutorial_4_title">REPAIR THE CRACK</string>
+    <string name="tutorial_4_body">When a placed floor cracks, the amber ring counts down. Arm REPAIR and the next section you catch becomes repair material instead of a new floor.</string>
+    <string name="tutorial_back">BACK</string>
+    <string name="tutorial_next">NEXT</string>
+    <string name="tutorial_build">BUILD NOW</string>
+
+    <string name="levelmap_title">LEVEL MAP</string>
+    <string name="levelmap_goal">%1$d FLOORS</string>
+    <string name="levelmap_locked_note">CLEAR STAGE %1$02d FIRST</string>
+    <string name="levelmap_footer">STAGES %1$02d / %2$02d · %3$d STARS</string>
+    <string name="levelmap_number">%1$02d</string>
+    <string name="state_stage_locked">STAGE LOCKED</string>
+    <string name="state_stage_open">STAGE OPEN, %1$d OF 3 STARS</string>
+
+    <string name="blueprints_title">COLLECTION</string>
+    <string name="blueprint_1_name">CONCRETE SLAB</string>
+    <string name="blueprint_2_name">STEEL TRUSS</string>
+    <string name="blueprint_3_name">GLASS CURTAIN</string>
+    <string name="blueprint_4_name">COPPER LATTICE</string>
+    <string name="blueprint_5_name">SKYLINE CROWN</string>
+    <string name="blueprint_1_passive">BASELINE SECTION, NO MODIFIER</string>
+    <string name="blueprint_2_passive">EDGE CATCH LEANS ONE LESS</string>
+    <string name="blueprint_3_passive">CLEAN CATCH SCORES x1.2</string>
+    <string name="blueprint_4_passive">REPAIR RING 10s, REPAIR PAYS 200</string>
+    <string name="blueprint_5_passive">TILT DECAYS 2, FOUR COUNTERWEIGHTS</string>
+    <string name="blueprint_cost">%1$d RIVETS</string>
+    <string name="blueprint_cost_stars">%1$d RIVETS · %2$d STARS</string>
+    <string name="blueprint_unlock">UNLOCK</string>
+    <string name="blueprint_equipped">EQUIPPED</string>
+    <string name="blueprint_note_poor">NOT ENOUGH RIVETS</string>
+    <string name="blueprint_note_stars">EARN MORE STARS FIRST</string>
+    <string name="blueprints_footer">EQUIPPED BLUEPRINTS CHANGE THE NEXT STAGE</string>
+    <string name="state_blueprint_locked">LOCKED</string>
+    <string name="state_blueprint_owned">OWNED</string>
+    <string name="state_blueprint_equipped">IN USE</string>
+
+    <string name="missions_title">MISSIONS</string>
+    <string name="mission_1">PLACE 40 FLOORS</string>
+    <string name="mission_2">15 CLEAN CATCHES IN ONE STAGE</string>
+    <string name="mission_3">REPAIR 5 CRACKED FLOORS</string>
+    <string name="mission_4">CLEAR A STAGE UNDER LEAN 5</string>
+    <string name="mission_5">SPEND 10 COUNTERWEIGHTS</string>
+    <string name="mission_6">LAND 20 QUICK RELEASES</string>
+    <string name="mission_7">CLEAR 3 STAGES</string>
+    <string name="mission_8">REACH A STREAK OF 10</string>
+    <string name="mission_progress">%1$d / %2$d</string>
+    <string name="mission_reward">+%1$d RIVETS</string>
+    <string name="mission_claim">CLAIM</string>
+    <string name="mission_claimed">CLAIMED</string>
+    <string name="missions_empty">FRESH CONTRACTS ARRIVE WITH THE NEXT SHIFT</string>
+    <string name="missions_footer">CYCLE %1$02d</string>
+    <string name="state_mission_claimed">CONTRACT CLAIMED</string>
+    <string name="state_mission_ready">CONTRACT READY</string>
+    <string name="state_mission_running">CONTRACT IN PROGRESS</string>
+
+    <string name="settings_title">SETTINGS</string>
+    <string name="setting_control">CONTROL MODE</string>
+    <string name="setting_control_hint">HOW THE PLATFORM FOLLOWS YOUR FINGER</string>
+    <string name="setting_control_select">LANE SELECT</string>
+    <string name="setting_control_drag">DRAG PLATFORM</string>
+    <string name="setting_forecast">WIND FORECAST</string>
+    <string name="setting_forecast_hint">SCORE x1.15 WHEN OFF</string>
+    <string name="setting_motion">REDUCED MOTION</string>
+    <string name="setting_motion_hint">STOPS PARALLAX, SHAKE AND DECOR</string>
+    <string name="setting_contrast">HIGH CONTRAST LANES</string>
+    <string name="setting_contrast_hint">BRIGHTER DIVIDERS IN THE SHAFT</string>
+    <string name="setting_reset">RESET PROGRESS</string>
+    <string name="setting_reset_hint">CLEARS EVERY STAGE, STAR AND RIVET</string>
+    <string name="action_reset">RESET</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+
+    <string name="confirm_reset_title">RESET PROGRESS</string>
+    <string name="confirm_reset_body">Every cleared stage, every star and every rivet will be cleared from this device.</string>
+    <string name="confirm_yes">CONFIRM</string>
+    <string name="confirm_no">CANCEL</string>
+</resources>
